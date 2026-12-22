@@ -1,4 +1,4 @@
-const CACHE = 'cantare-v10';
+const CACHE = 'cantare-v11';
 const ASSETS = ['./', 'index.html', 'app.js', 'app.css', 'manifest.webmanifest',
   'react.production.min.js', 'react-dom.production.min.js', 'supabase.js',
   'icon.svg', 'assets/cantare-app-192.png', 'assets/cantare-app-512.png', 'apple-touch-icon.png'];
