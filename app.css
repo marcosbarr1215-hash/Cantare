@@ -40,3 +40,13 @@ html.dark .hover\:bg-\[\#e6f4f7\]\/60:hover{background-color:#133339!important}
 html.dark .bg-\[\#f8fbfc\]\/50{background-color:#18252e!important}
 html.dark .bg-\[\#d7eef3\]{background-color:#133339!important}
 html.dark .border-\[\#9fd3df\]{border-color:#24343e!important}
+
+/* tarjetas del resumen (modo oscuro) */
+html.dark .bg-\[\#ecfdf5\]{background-color:#112c26!important;border-color:#1f5443!important}
+html.dark .bg-\[\#fffbeb\]{background-color:#2b2114!important;border-color:#604818!important}
+html.dark .bg-\[\#e6f4f7\].border{background-color:#143240!important;border-color:#23586a!important}
+html.dark .border-rose-200\/70{border-color:#5c2733!important}
+html.dark .text-\[\#059669\]{color:#34d399!important}
+html.dark .text-\[\#d97706\]{color:#fbbf24!important}
+html.dark .bg-\[\#e6f4f7\].border .text-\[\#0d8fa3\]{color:#5ccfe8!important}
+html.dark .rounded-xl>.text-xl.font-extrabold{font-size:1.5rem;line-height:2rem}
