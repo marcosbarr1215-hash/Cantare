@@ -74,3 +74,24 @@ html[data-tema=claro] [data-t=claro],html[data-tema=oscuro] [data-t=oscuro],html
 }
 h2.tabular-nums,h3.tabular-nums{font-family:'Plus Jakarta Sans',sans-serif}
 @media(max-width:1023px){.cantare-header .cantare-logo{order:-1}.cantare-header .cantare-header-right{order:0}}
+
+/* ===== Hoy ===== */
+.hoy-grid,.hcol{display:grid;gap:16px;align-content:start;min-width:0}
+@media(min-width:1024px){.hoy-grid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}}
+.hk{background:var(--sup);border:1px solid var(--borde);border-radius:16px;color:var(--texto)}
+.hk h2{padding:13px 18px;font-weight:700;color:var(--titulo);border-bottom:1px solid var(--borde)}
+.ht,.hf{display:flex;flex-wrap:wrap;gap:12px;padding:13px 18px;align-items:center}
+.ht+.ht,.hf+.hf{border-top:1px solid var(--borde)}
+.hh{display:flex;flex-direction:column;width:96px;white-space:nowrap;font-size:11px;color:var(--suave)}.hh b{font-size:16px;color:var(--acento)}
+.hav{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:var(--acento-bg);color:var(--acento)}
+.hc{flex:1;min-width:150px}.ha{display:flex;gap:8px;flex-wrap:wrap}
+.hn{font-weight:700;text-align:left}.hn:hover,.hr:hover{text-decoration:underline}
+.hs{font-size:12px;color:var(--suave)}.hr{font-size:12px;color:var(--acento);text-align:left}
+.hp{padding:13px 18px}
+.ha select,.hb{border:1px solid var(--borde);border-radius:10px;padding:6px 10px;font-size:12px;font-weight:600;background:var(--sup2);color:var(--texto)}
+.hok{background:var(--verde-bg);border-color:var(--verde-bd);color:var(--verde)}
+.hbar{height:8px;border-radius:8px;background:var(--ambar-bd);overflow:hidden;margin-bottom:6px}.hbar i{display:block;height:100%;background:var(--verde)}
+.hdos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.hdos>div{border:1px solid;border-radius:12px;padding:10px;display:flex;flex-direction:column;font-size:12px}.hdos b{font-size:19px;font-family:'IBM Plex Mono',monospace}
+.hv{background:var(--verde-bg);border-color:var(--verde-bd);color:var(--verde)}.hm{background:var(--ambar-bg);border-color:var(--ambar-bd);color:var(--ambar)}
+.htoast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:80;display:flex;gap:14px;background:#112b38;color:#fff;padding:12px 16px;border-radius:12px;font-size:13px;white-space:nowrap}.htoast button{font-weight:700;color:#5ad1e3}
