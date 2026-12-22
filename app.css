@@ -127,3 +127,4 @@ h2.tabular-nums,h3.tabular-nums{font-family:'Plus Jakarta Sans',sans-serif}
 .zbars{display:flex;gap:10px;height:180px;padding:16px 18px 0}.zcol{flex:1;display:flex;flex-direction:column;align-items:center}
 .zpila{flex:1;width:100%;max-width:46px;display:flex;flex-direction:column;justify-content:flex-end}.zp{background:var(--ambar)}.zc{background:var(--verde)}
 .zcard{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:18px;background:#112b38;color:#e6eef2}.ztit{font-family:Lora,serif;font-size:22px;color:#5ad1e3}
+.htoast.herr{background:#7f1d2d;white-space:normal;width:max-content;max-width:90vw}
