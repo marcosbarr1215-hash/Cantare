@@ -50,3 +50,10 @@ html.dark .text-\[\#059669\]{color:#34d399!important}
 html.dark .text-\[\#d97706\]{color:#fbbf24!important}
 html.dark .bg-\[\#e6f4f7\].border .text-\[\#0d8fa3\]{color:#5ccfe8!important}
 html.dark .rounded-xl>.text-xl.font-extrabold{font-size:1.5rem;line-height:2rem}
+
+/* menú principal */
+.cantare-nav{background:rgba(6,22,31,.35);padding:3px;border-radius:14px}
+.cantare-nav>button{display:inline-flex;align-items:center;gap:7px;border-radius:11px}
+.cantare-nav>button[class*="bg-[#0d8fa3]"]{background-color:#1ba3b9}
+@media(min-width:900px){.cantare-nav{position:absolute;left:50%;transform:translateX(-50%)}}
+.cantare-nav>button{justify-content:center}
