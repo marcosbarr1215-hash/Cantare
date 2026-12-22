@@ -1,8 +1,8 @@
-const CACHE = 'cantare-v3';
+const CACHE = 'cantare-v4';
 const ASSETS = ['./', 'index.html', 'app.js', 'app.css', 'manifest.webmanifest',
   'react.production.min.js', 'react-dom.production.min.js', 'supabase.js',
   'icon.svg', 'assets/cantare-app-192.png', 'assets/cantare-app-512.png', 'apple-touch-icon.png'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))); self.skipWaiting(); });
+self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(ASSETS.map(a => c.add(a))))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('cantare-') && k !== CACHE).map(k => caches.delete(k)))));
   self.clients.claim();
