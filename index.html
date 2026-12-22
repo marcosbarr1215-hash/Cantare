@@ -15,9 +15,9 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="app.css" />
-  <script>window.cantareTema=function(n){var t=n||'oscuro';try{if(n)localStorage.setItem('cantare_tema',n);else t=localStorage.getItem('cantare_tema')||'oscuro'}catch(e){}document.documentElement.classList.toggle('dark',t==='oscuro'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches));return t};cantareTema();matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){cantareTema()})</script>
+  <script>window.cantareTema=function(n){var t=n||'oscuro';try{if(n)localStorage.setItem('cantare_tema',n);else t=localStorage.getItem('cantare_tema')||'oscuro'}catch(e){}document.documentElement.dataset.tema=t;document.documentElement.classList.toggle('dark',t==='oscuro'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches));return t};cantareTema();matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){cantareTema()})</script>
   <style>body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}</style>
 </head>
 <body class="antialiased">
