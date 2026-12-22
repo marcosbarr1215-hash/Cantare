@@ -95,3 +95,14 @@ h2.tabular-nums,h3.tabular-nums{font-family:'Plus Jakarta Sans',sans-serif}
 .hdos>div{border:1px solid;border-radius:12px;padding:10px;display:flex;flex-direction:column;font-size:12px}.hdos b{font-size:19px;font-family:'IBM Plex Mono',monospace}
 .hv{background:var(--verde-bg);border-color:var(--verde-bd);color:var(--verde)}.hm{background:var(--ambar-bg);border-color:var(--ambar-bd);color:var(--ambar)}
 .htoast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:80;display:flex;gap:14px;background:#112b38;color:#fff;padding:12px 16px;border-radius:12px;font-size:13px;white-space:nowrap}.htoast button{font-weight:700;color:#5ad1e3}
+
+/* ===== Alumnos ===== */
+.hrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.htit{font-family:Lora,serif;font-size:24px;font-weight:700;color:var(--titulo)}
+.hin{flex:1;min-width:140px;width:100%;border:1px solid var(--borde);border-radius:10px;padding:9px 12px;font-size:14px;background:var(--sup);color:var(--texto)}
+.hseg{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+.hseg button{white-space:nowrap;padding:7px 12px;border-radius:10px;font-size:13px;font-weight:600;color:var(--suave);border:1px solid var(--borde)}
+.hseg button[aria-pressed=true]{background:#0b7a8a;border-color:#0b7a8a;color:#fff}
+.hpri{background:#0b7a8a;border-color:#0b7a8a;color:#fff}
+.hdebe{background:var(--ambar-bg);border-color:var(--ambar-bd);color:var(--ambar)}
+.hal{font-size:12px;font-weight:600;color:var(--ambar)}.hprog{width:130px}.hpre{white-space:pre-wrap}
