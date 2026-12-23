@@ -53,3 +53,5 @@ html,body{background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',
 @media(max-width:767px){:root{--bottom-nav-h:64px}.app-header{padding:0 14px}.desktop-nav{display:none}.app-main{padding-bottom:90px}.bottom-nav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:35;background:var(--head1);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}.bottom-nav-btn{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;color:#d4ebf0;padding:5px;border-radius:11px}.bottom-nav-btn.is-active{background:#1ba3b9;color:#fff}.nav-dot{position:absolute;top:5px;right:35%;width:8px;height:8px;border-radius:50%;background:#fbbf24}.toast-stack{bottom:80px}.cal-events{display:none}.cal-dots{display:flex}.cal-cell{min-height:48px}}
 h1,h2,h3,h4,.page-title,.card-title{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 [data-theme=dark] .stat-brand .stat-value{color:#5ad1e3}
+@media(min-width:640px){.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.w-56{width:224px}.theme-opt{white-space:nowrap}
