@@ -1,0 +1,2 @@
+(function(){var d=document.documentElement,t='light';try{t=localStorage.getItem('cantare-theme')||'light'}catch(e){}d.setAttribute('data-theme',t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');
+if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})})();
