@@ -55,3 +55,4 @@ h1,h2,h3,h4,.page-title,.card-title{font-family:'Plus Jakarta Sans',system-ui,sa
 [data-theme=dark] .stat-brand .stat-value{color:#5ad1e3}
 @media(min-width:640px){.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .w-56{width:224px}.theme-opt{white-space:nowrap}
+.resumen{cursor:pointer;list-style:none}.resumen::-webkit-details-marker{display:none}.resumen svg{flex-shrink:0;transition:transform .2s}details[open]>.resumen svg{transform:rotate(180deg)}.mt-3{margin-top:12px}
